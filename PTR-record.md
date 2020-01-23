@@ -1,0 +1,2 @@
+https://kb.intermedia.net/article/1317
+Pointer records are used for reverse dns lookups a PTR has a corresponding A record. DNS lookups allows you to find a host based on their IP but its mainly used on the internet to verify server names for spam prevention. 
