@@ -2,4 +2,4 @@ For lab 00 we established an enviorment with a workstation(wks01), server core(a
 
 *  Server Core https://github.com/tonybona/sys265/wiki/Server-core
 *  DnsResourceRecord https://github.com/tonybona/sys265/wiki/DnsResourceRecords
-* 
+*  PTR Record https://github.com/tonybona/sys265/wiki/PTR-record
