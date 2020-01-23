@@ -1,0 +1,2 @@
+https://docs.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core
+Server core is an install option for Windows Server it is down without a UI for efficiency to do just the essentials. Things like taskbar, windows explorer, internet explorer even audio are dropped. The stripped down nature not only improves processing but kinda of more secure as there is less Microsoft product to attack. Powershell, command prompt are how you get aroudn you can also use some gui like Windbg.
