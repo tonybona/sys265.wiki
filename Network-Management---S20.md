@@ -1,0 +1,1 @@
+Before I started the actual lab I added a new user to web01 and made them a sudo user with "useradd anthony" and "usermod -a -G wheel anthony". Starting the lab I went onto wks01 to configure pfsense and enable SNMP which I access by clicking the 3 menu bars and going under services.I restarted SNMP by going to the top of the screen by clicking the restart arrow.
