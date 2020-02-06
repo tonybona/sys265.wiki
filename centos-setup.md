@@ -1,6 +1,6 @@
  To add a user to centos with "adduser username" then "passwd username" then if you want a sudo user "usermod -aG wheel username" , to disable rootSSH go to "/etc/ssh/sshd_config"
 
 
-nmcli - https://developer.gnome.org/NetworkManager/stable/nmcli.html
+nmcli - 3.9 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli
 
 Cockpit centos8 -
