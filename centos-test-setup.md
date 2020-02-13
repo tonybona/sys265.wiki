@@ -2,8 +2,6 @@
 
 adding domain admins https://unix.stackexchange.com/questions/495642/add-domain-admins-group-in-sudo-users
 
-nmcli - 3.9 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli
-https://www.putorius.net/update-search-domains-on-red-hat-7.html
-
+nmcli - Network manager command line interface is tool for network configuration. It allows you to add and delete network connections along with changing their settings
 
 Cockpit centos8 -
