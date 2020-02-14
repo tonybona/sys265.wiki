@@ -13,3 +13,5 @@ I miss configured the repository to dcoker I had to go into apt in order to cont
 
 netplan - https://netplan.io/examples
 yaml - https://docs.saltstack.com/en/master/topics/troubleshooting/yaml_idiosyncrasies.html
+
+docker compose install https://docs.docker.com/compose/install/
