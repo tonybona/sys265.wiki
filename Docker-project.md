@@ -1,0 +1,1 @@
+https://doc.owncloud.com/server/10.4/admin_manual/installation/docker/#installation-on-a-local-machine
