@@ -1,5 +1,8 @@
+Adding a sudo user is almost the same as centos
 adduser username
+
 usermod -aG sudo username
+
 use vi to config yaml makes indentation much easier
 netplan - https://netplan.io/examples
 
