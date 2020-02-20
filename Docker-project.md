@@ -7,12 +7,8 @@ cd owncloud-docker-server
 
 wget https://raw.githubusercontent.com/owncloud/docs/master/modules/admin_manual/examples/installation/docker/docker-compose.yml
 
-cat << EOF > .env
-OWNCLOUD_VERSION=10.4
-OWNCLOUD_DOMAIN=localhost
-ADMIN_USERNAME=anthony
-ADMIN_PASSWORD=CatAllergy11
-HTTP_PORT=8080
-EOF
+I modified the user name and passwords for all MariaDB and OwncloduDB in the file https://github.com/tonybona/sys265/blob/master/docker01/docker-compose.yml
+
+
 
 docker-compose up -d
