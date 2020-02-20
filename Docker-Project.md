@@ -1,3 +1,5 @@
+
+***
 https://doc.owncloud.com/server/10.4/admin_manual/installation/docker/#installation-on-a-local-machine
 I followed the official documentation for a docker-compose installation
 
@@ -10,14 +12,16 @@ cd owncloud-docker-server
 wget https://raw.githubusercontent.com/owncloud/docs/master/modules/admin_manual/examples/installation/docker/docker-compose.yml
 
 I created the environment configuration file with cat the offcial documentation is not currently correct here as they changed it for an upcoming release so I had to change 10.4 to 10.3, I also changed the default admin to anthony-adm and gave them a password
-cat << EOF > .env
-OWNCLOUD_VERSION=10.4
-OWNCLOUD_DOMAIN=localhost
-ADMIN_USERNAME=anthony
-ADMIN_PASSWORD=CatAllergy11
-HTTP_PORT=8080
-EOF
+cat << EOF > .env ***
+OWNCLOUD_VERSION=10.4 *** 
+OWNCLOUD_DOMAIN=localhost ***
+ADMIN_USERNAME=anthony ***
+ADMIN_PASSWORD=CatAllergy11 ***
+HTTP_PORT=8080 ***
+EOF ***
 Finally I ran docker compose up with the detached option
 docker-compose up -d
 
 https://github.com/tonybona/sys265/blob/master/docker01/docker-compose.yml
+***
+`* `
