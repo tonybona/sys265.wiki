@@ -17,6 +17,8 @@ Syntax for repositories is especially important I miss configured the repository
 
 netplan - Netplan is tool for configuring networks on a linux system it is used with command line and reads its config from a yaml file 
 
+https://docs.docker.com/engine/reference/commandline/system_prune/ docker system prune for cleaning up volumes
+
 yaml - Yaml is a language that wants to be the most human readable solution to data structuring languages by learning from established languages and providing familiarity 
 
 docker compose install https://docs.docker.com/compose/install/  info https://linuxhint.com/beginners_guide_docker_compose/
