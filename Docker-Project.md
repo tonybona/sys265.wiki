@@ -4,6 +4,7 @@ https://doc.owncloud.com/server/10.4/admin_manual/installation/docker/#installat
 I followed the official documentation for a docker-compose installation
 
 **I first created a new directory and changed into it**
+
 mkdir owncloud-docker-server
 
 cd owncloud-docker-server
