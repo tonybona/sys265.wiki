@@ -29,7 +29,7 @@ HTTP_PORT=8080
 
 EOF 
 
-Finally I ran docker compose up with the detached option
+**Finally I ran docker compose up with the detached option**
 
 docker-compose up -d
 
