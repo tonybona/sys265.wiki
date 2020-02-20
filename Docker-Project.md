@@ -38,5 +38,7 @@ EOF
 
 docker-compose up -d
 
+Once it was up I was able to login and access my file storage and OwnCloud's market which worked like an app store in there I found and added two factor authentication
+
 
 
