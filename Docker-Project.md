@@ -14,7 +14,7 @@ wget https://raw.githubusercontent.com/owncloud/docs/master/modules/admin_manual
 
 **My compose file** https://github.com/tonybona/sys265/blob/master/docker01/docker-compose.yml
 
-**I created the environment configuration file with cat **
+**I created the environment configuration file with cat**
 
 **The offcial documentation is not currently correct here as they changed it for an upcoming release so I had to change to the current latest version 10.3 rather than the future one which will be 10.4**
  
