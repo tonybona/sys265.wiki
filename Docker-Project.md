@@ -12,7 +12,7 @@ cd owncloud-docker-server
 
 wget https://raw.githubusercontent.com/owncloud/docs/master/modules/admin_manual/examples/installation/docker/docker-compose.yml
 
-My compose file https://github.com/tonybona/sys265/blob/master/docker01/docker-compose.yml
+**My compose file** https://github.com/tonybona/sys265/blob/master/docker01/docker-compose.yml
 
 **I created the environment configuration file with cat 
 
