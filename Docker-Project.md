@@ -13,7 +13,7 @@ wget https://raw.githubusercontent.com/owncloud/docs/master/modules/admin_manual
 
 My compose file https://github.com/tonybona/sys265/blob/master/docker01/docker-compose.yml
 
-**I created the environment configuration file with cat the offcial documentation is not currently correct here as they changed it for an upcoming release so I had to change 10.4 to 10.3, I also changed the default admin to anthony-adm and gave them a new password**
+**I created the environment configuration file with cat, the offcial documentation is not currently correct here as they changed it for an upcoming release so I had to change 10.4 to 10.3. I also changed the default admin to anthony-adm and gave the admin a new password**
 
 cat << EOF > .env
 
