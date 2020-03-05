@@ -56,6 +56,8 @@ Now that windows was up I could use win_chocolatey by creating windows_software.
 
 **playbooks**
 
-https://github.com/tonybona/sys265/blob/master/controller01/webmin.yml
+webmin https://github.com/tonybona/sys265/blob/master/controller01/webmin.yml
+
+window https://github.com/tonybona/sys265/blob/master/controller01/windows_software.yml
 
 
