@@ -3,7 +3,7 @@ Adding deployer to controller01-anthony ansible01-anthony ansible02-anthony
 "usermod -aG sudo deployer"
 "su - deployer"
 
-I configured network by going to "/etc/netplan/50-cloud-init.yaml"
+I configured network by going to "/etc/netplan/50-cloud-init.yaml" with vi
 
 created rsa key pair "ssh-keygen -t rsa -C "sys265" saved pair in default file (just hit enter) gave it a password
 
