@@ -54,5 +54,8 @@ after saving inventory.txt I ran the windows ping pong "ansible windows -i inven
 
 Now that windows was up I could use win_chocolatey by creating windows_software.yml
 
+**playbooks**
+
+https://github.com/tonybona/sys265/blob/master/controller01/webmin.yml
 
 
