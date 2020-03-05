@@ -52,5 +52,7 @@ ansible_winrm_port=5986
 
 after saving inventory.txt I ran the windows ping pong "ansible windows -i inventory.txt -m win_ping --ask-pass"
 
+Now that windows was up I could use win_chocolatey by creating windows_software.yml
+
 
 
