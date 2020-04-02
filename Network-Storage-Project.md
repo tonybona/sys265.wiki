@@ -8,7 +8,8 @@ Ceph02 (has additional disk)(OSD,MGR)
 
 CephMonitor (mon)
 
-**Installing ceph with yum**
+
+**Installing ceph with yum On CephDeploy**
 
 **Go into /etc/hosts file with a text editor of your choice and add your four hosts**
 
