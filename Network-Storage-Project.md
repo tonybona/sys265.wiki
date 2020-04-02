@@ -59,15 +59,8 @@ ssh-copy-id cephadm@ceph-monitor
 **Add hosts and users as recommended **
 
 vi ~/.ssh/config
-Host Ceph01
-   Hostname Ceph01
-   User cephadm
-Host Ceph02
-   Hostname Ceph02
-   User cephadm
-Host CephMonitor
-   Hostname CephMonitor
-   User cephadm
+
+https://github.com/tonybona/sys265/blob/tonybona-netstore/netstore%20hosts
 
 **On CephDeploy Set firewall permissions**
 
@@ -116,18 +109,16 @@ cd ceph_cluster/
 ceph-deploy new ceph-monitor 
 
 **I personally had errors upgrading pip and ceph-deploy fixed this**
-**“sudo pip install --upgrade pip” and  “sudo pip install --upgrade ceph-deploy” fixed this**
-**Update Ceph.conf with your public network**
 
-[global]
-fsid = b1e269f0-03ea-4545-8ffd-4e0f79350900
-mon_initial_members = CephMonitor
-mon_host = 10.0.5.20
-auth_cluster_required = cephx
-auth_service_required = cephx
-auth_client_required = cephx
-public network = 10.0.5.0/24
-osd pool default size = 2
+“sudo pip install --upgrade pip” 
+
+“sudo pip install --upgrade ceph-deploy” fixed this
+
+**Update Ceph.conf **
+
+vi ceph.conf
+
+https://github.com/tonybona/sys265/blob/tonybona-netstore/ceph.conf
 
 **After saving the file go to your home directory to deploy ceph to all your nodes Ceph will deploy one machine at a time this will take a few minutes when started**
 
