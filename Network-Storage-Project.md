@@ -12,13 +12,13 @@ CephMonitor (mon)
 
 **Go into /etc/hosts file with a text editor of your choice and add your four hosts**
 
-10.0.5.17 CephDeploy (centos1)
+10.0.5.17 CephDeploy 
 
-10.0.5.18 Ceph01 (centos 2)
+10.0.5.18 Ceph01 
 
-10.0.5.19 Ceph02 (centos 3)
+10.0.5.19 Ceph02 
 
-10.0.5.20 CephMonitor (centos 4)
+10.0.5.20 CephMonitor
 
 **Make sure you don't have time synchronization issues with ntp**
 
