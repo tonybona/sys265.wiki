@@ -58,9 +58,9 @@ ssh-copy-id cephadm@ceph-monitor
 
 **Add hosts and users as recommended **
 
-vi ~/.ssh/config
+vi ~/.ssh/config 
 
-https://github.com/tonybona/sys265/blob/tonybona-netstore/netstore%20hosts
+config link https://github.com/tonybona/sys265/blob/tonybona-netstore/netstore%20hosts
 
 **On CephDeploy Set firewall permissions**
 
@@ -118,7 +118,7 @@ ceph-deploy new ceph-monitor
 
 vi ceph.conf
 
-https://github.com/tonybona/sys265/blob/tonybona-netstore/ceph.conf
+conf link -https://github.com/tonybona/sys265/blob/tonybona-netstore/ceph.conf
 
 **After saving the file go to your home directory to deploy ceph to all your nodes Ceph will deploy one machine at a time this will take a few minutes when started**
 
