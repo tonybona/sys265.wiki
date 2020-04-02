@@ -132,7 +132,7 @@ ceph-deploy mon create-initial
 
 ceph-deploy admin ceph-controller ceph-compute01 ceph-compute02 ceph-monitor
 
-**Install the Manager daemon from Ceph-admin node on Ceph Compute Nodes (OSD) **
+**Install the Manager daemon from Ceph-admin node on Ceph Compute Nodes (OSD)**
 
 ceph-deploy mgr create ceph-compute01 ceph-compute02
 
