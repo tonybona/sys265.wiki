@@ -56,7 +56,7 @@ ssh-copy-id cephadm@ceph-compute02
 
 ssh-copy-id cephadm@ceph-monitor
 
-**Add hosts and users as recommended **
+**Add hosts and users as recommended**
 
 vi ~/.ssh/config 
 
@@ -114,7 +114,7 @@ ceph-deploy new ceph-monitor
 
 “sudo pip install --upgrade ceph-deploy” fixed this
 
-**Update Ceph.conf **
+**Update Ceph.conf**
 
 vi ceph.conf
 
